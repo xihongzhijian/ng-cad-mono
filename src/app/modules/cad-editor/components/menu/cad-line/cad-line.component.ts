@@ -20,7 +20,6 @@ import {
   CadLineLike,
   cadLineOptions,
   CadMtext,
-  CadStylizer,
   Defaults,
   findAdjacentLines,
   generatePointsMap,
