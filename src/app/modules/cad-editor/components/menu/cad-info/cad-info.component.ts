@@ -79,7 +79,7 @@ export class CadInfoComponent extends Utils() implements OnInit, OnDestroy {
   }
   intersectionEff = this.status.getCadStatusEffect(
     (v): v is CadStatusIntersection => {
-      return v instanceof CadStatusIntersection;
+      return v instanceof CadStatusIntersection && v.info === this.cadStatusIntersectionInfo;
     },
     () => {
       this.prevConfig = this._setIntersectionConfig();
